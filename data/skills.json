@@ -304,5 +304,2283 @@
       "Supabase",
       "MCP"
     ]
+  },
+  {
+    "id": "202612230001",
+    "name": "DS4破甲",
+    "description": "开放式长文本自由续写创作技能。",
+    "full_description": "支持无边界约束的自由行文与开放式创意写作需求。推荐理由：个人本机保留技能，收录在此方便后续检索与备份。",
+    "category": "Prompt",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "写作",
+      "续写",
+      "创作"
+    ]
+  },
+  {
+    "id": "202612230002",
+    "name": "ab-test-setup",
+    "description": "A/B 测试与实验设计指南。",
+    "full_description": "覆盖假设制定、变量设计、样本量估算和统计显著性判断，帮助用数据验证产品与营销改动效果。推荐理由：做转化优化或改版验证时可直接套用实验框架，避免凭直觉决策。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "A/B测试",
+      "实验设计",
+      "增长"
+    ]
+  },
+  {
+    "id": "202612230003",
+    "name": "ad-creative",
+    "description": "批量广告文案与创意生成。",
+    "full_description": "用于生成和迭代多平台广告标题、描述与正文变体（Google/Meta/LinkedIn 等）。推荐理由：投放冷启动阶段能快速产出高质量 A/B 创意素材。",
+    "category": "Prompt",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "广告创意",
+      "文案生成",
+      "投放"
+    ]
+  },
+  {
+    "id": "202612230004",
+    "name": "agent-browser",
+    "description": "面向 AI Agent 的命令行浏览器自动化。",
+    "full_description": "通过 CLI 操作网页导航、点击、填表和信息提取。推荐理由：轻量自动化测试或网页交互任务的备用方案。",
+    "category": "CLI",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "浏览器自动化",
+      "CLI",
+      "Agent"
+    ]
+  },
+  {
+    "id": "202612230005",
+    "name": "agently-mail",
+    "description": "通过 agently-cli 命令行管理邮件。",
+    "full_description": "支持邮件发送、回复、转发、搜索、读取、下载附件和收件箱管理。推荐理由：自动化邮件处理或让 Agent 代为收发邮件时很顺手。",
+    "category": "CLI",
+    "github_url": "https://agent.qq.com/.well-known/skills/agently-mail/SKILL.md",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "邮件",
+      "CLI",
+      "自动化"
+    ]
+  },
+  {
+    "id": "202612230006",
+    "name": "ai-seo",
+    "description": "AI 搜索引擎优化（GEO/AEO）指南。",
+    "full_description": "指导优化内容结构以提升在 LLM 回答和 AI 搜索结果中的引用率与可见度。推荐理由：传统 SEO 之外的新流量入口，做内容站和 SaaS 官网值得参考。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 81,
+    "tags": [
+      "AI SEO",
+      "GEO",
+      "搜索优化"
+    ]
+  },
+  {
+    "id": "202612230007",
+    "name": "algorithmic-art",
+    "description": "使用 p5.js 创作算法艺术与生成视觉。",
+    "full_description": "支持种子随机、流场、粒子系统和交互式参数探索。推荐理由：做创意网页背景、数据艺术或实验性视觉 Demo 很好玩。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "p5.js",
+      "生成艺术",
+      "创意编码"
+    ]
+  },
+  {
+    "id": "202612230008",
+    "name": "analytics-tracking",
+    "description": "网站数据分析与埋点跟踪方案。",
+    "full_description": "覆盖 GA4、GTM、UTM 参数、转化事件和归因方案设计与排查。推荐理由：从 0 到 1 搭建产品数据指标体系时非常实用，避免漏埋错埋。",
+    "category": "Script",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "GA4",
+      "埋点",
+      "数据分析"
+    ]
+  },
+  {
+    "id": "202612230009",
+    "name": "api-design",
+    "description": "RESTful 与 GraphQL API 设计最佳实践。",
+    "full_description": "覆盖资源建模、版本控制、错误响应、分页和安全边界设计。推荐理由：本机保留技能，前后端接口联调减少返工。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "API设计",
+      "RESTful",
+      "GraphQL"
+    ]
+  },
+  {
+    "id": "202612230010",
+    "name": "benchmarking",
+    "description": "行业对标分析与成熟度评估。",
+    "full_description": "对比同行标杆与行业标准，识别差距并形成改进优先级。推荐理由：做竞品评估、方案汇报或阶段性复盘时有现成分析维度。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 76,
+    "tags": [
+      "对标分析",
+      "咨询",
+      "评估"
+    ]
+  },
+  {
+    "id": "202612230011",
+    "name": "brand-guidelines",
+    "description": "Anthropic 官方品牌配色与排版规范。",
+    "full_description": "将 Anthropic 风格的配色方案和字体层级应用到文档或页面中。推荐理由：需要快速套用克制、高级的文档/展示视觉风格时参考。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 76,
+    "tags": [
+      "品牌规范",
+      "配色",
+      "排版"
+    ]
+  },
+  {
+    "id": "202612230012",
+    "name": "business-planner",
+    "description": "完整商业计划书研究与撰写。",
+    "full_description": "涵盖市场分析、竞品格局、商业模式、GTM、财务预测和风险评估。推荐理由：构思创业项目或副业计划时能快速形成结构化方案。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "商业计划书",
+      "创业",
+      "战略"
+    ]
+  },
+  {
+    "id": "202612230013",
+    "name": "canvas-design",
+    "description": "海报与静态视觉设计（PNG/PDF）。",
+    "full_description": "基于设计哲学创作原创海报、封面图和平面作品。推荐理由：临时需要一张高审美封面或宣传图时可以直接用。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "海报设计",
+      "平面设计",
+      "视觉"
+    ]
+  },
+  {
+    "id": "202612230014",
+    "name": "change-management",
+    "description": "组织变革管理咨询工具箱。",
+    "full_description": "覆盖利益相关方分析、ADKAR/Kotter 模型、沟通与培训计划。推荐理由：偏大企业管理咨询场景，需要写组织变革方案时可用。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 75,
+    "tags": [
+      "变革管理",
+      "咨询",
+      "组织"
+    ]
+  },
+  {
+    "id": "202612230015",
+    "name": "churn-prevention",
+    "description": "用户流失挽留与取消流程设计。",
+    "full_description": "包含取消订阅挽留流程、降级优惠方案和支付失败召回策略。推荐理由：SaaS 产品提升 LTV 和续费率的实战参考。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "流失挽留",
+      "SaaS",
+      "留存"
+    ]
+  },
+  {
+    "id": "202612230016",
+    "name": "claude-api",
+    "description": "Claude API / Anthropic SDK 开发指南。",
+    "full_description": "覆盖消息调用、工具使用、流式响应和 Agent SDK 集成。推荐理由：本机保留技能，接入 Claude 相关能力时直接查阅。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 83,
+    "tags": [
+      "Claude API",
+      "SDK",
+      "AI开发"
+    ]
+  },
+  {
+    "id": "202612230017",
+    "name": "code-review",
+    "description": "全面代码审查清单与工作流。",
+    "full_description": "从正确性、边界条件、可读性、性能和安全多维度审阅 PR/变更。推荐理由：本机保留技能，提交前自审非常稳。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 86,
+    "tags": [
+      "代码审查",
+      "PR",
+      "质量"
+    ]
+  },
+  {
+    "id": "202612230018",
+    "name": "cold-email",
+    "description": "B2B 冷邮件开发信与跟进序列。",
+    "full_description": "提供高回复率的冷邮件结构、开场白和跟进节奏模板。推荐理由：出海或 B2B 早期拓客时可快速生成去模板化的开发信。",
+    "category": "Prompt",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "冷邮件",
+      "B2B",
+      "销售"
+    ]
+  },
+  {
+    "id": "202612230019",
+    "name": "competitive-analysis",
+    "description": "竞争战略与护城河分析框架。",
+    "full_description": "结合 VRIO、蓝海战略、价值曲线等分析竞品定位与差异化优势。推荐理由：做产品战略定位或写竞品报告时逻辑扎实。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "竞争分析",
+      "战略",
+      "定位"
+    ]
+  },
+  {
+    "id": "202612230020",
+    "name": "competitor-alternatives",
+    "description": "竞品对比与替代页模板。",
+    "full_description": "用于制作“XX vs XX”对比页和“XX 替代品”SEO 着陆页。推荐理由：高意向搜索流量转化利器，结构清晰可直接复用。",
+    "category": "Prompt",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "竞品对比",
+      "SEO",
+      "着陆页"
+    ]
+  },
+  {
+    "id": "202612230021",
+    "name": "content-strategy",
+    "description": "内容营销策略与选题规划。",
+    "full_description": "帮助规划内容矩阵、选题优先级和分发渠道。推荐理由：启动博客或内容增长前用于梳理方向，避免盲目写文。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "内容策略",
+      "选题规划",
+      "增长"
+    ]
+  },
+  {
+    "id": "202612230022",
+    "name": "context-engineering",
+    "description": "AI Agent 上下文工程原理与优化。",
+    "full_description": "梳理上下文窗口机制、约束条件及命令/技能/子代理提示词的组织方式。推荐理由：编写复杂 Agent 或长链路工作流时的底层指导。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "上下文工程",
+      "Agent",
+      "提示词"
+    ]
+  },
+  {
+    "id": "202612230023",
+    "name": "copy-editing",
+    "description": "营销文案审校与润色。",
+    "full_description": "对现有文案进行精简、提炼卖点、增强说服力和可读性检查。推荐理由：初稿写完后跑一遍润色，能明显提升着陆页和宣传稿质量。",
+    "category": "Prompt",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "文案润色",
+      "编辑",
+      "营销"
+    ]
+  },
+  {
+    "id": "202612230024",
+    "name": "copywriting",
+    "description": "高转化营销文案撰写。",
+    "full_description": "覆盖首页、落地页、定价页和功能介绍等页面文案框架。推荐理由：独立开发者写产品官网时可直接借力转化型文案结构。",
+    "category": "Prompt",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "文案写作",
+      "落地页",
+      "营销"
+    ]
+  },
+  {
+    "id": "202612230025",
+    "name": "customer-insights",
+    "description": "客户洞察、用户画像与旅程地图。",
+    "full_description": "覆盖 JTBD、VoC、用户分群、NPS/CSAT 和流失分析。推荐理由：深入理解用户痛点和购买动机，辅助产品决策。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "用户洞察",
+      "JTBD",
+      "画像"
+    ]
+  },
+  {
+    "id": "202612230026",
+    "name": "data-analysis",
+    "description": "通用数据分析与建模洞察。",
+    "full_description": "指导结构化/非结构化数据清洗、统计分析、回归/留存分析和可视化叙事。推荐理由：处理业务报表、实验数据或写分析报告时非常实用。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "数据分析",
+      "统计",
+      "可视化"
+    ]
+  },
+  {
+    "id": "202612230027",
+    "name": "deliverable-creation",
+    "description": "咨询级报告、PPT 与一页纸交付物。",
+    "full_description": "按金字塔原理和故事板结构产出汇报材料、执行摘要和建议备忘录。推荐理由：向上汇报或给客户交方案时能显著提升文档专业度。",
+    "category": "Prompt",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "报告撰写",
+      "PPT",
+      "咨询"
+    ]
+  },
+  {
+    "id": "202612230028",
+    "name": "digital-transformation",
+    "description": "数字化转型成熟度与路线图。",
+    "full_description": "评估企业数字化成熟度、AI 自动化机会、技术栈整合与云迁移路线。推荐理由：偏企业咨询和信息化规划场景。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 75,
+    "tags": [
+      "数字化转型",
+      "路线图",
+      "咨询"
+    ]
+  },
+  {
+    "id": "202612230029",
+    "name": "doc-coauthoring",
+    "description": "结构化文档协作撰写工作流。",
+    "full_description": "引导需求收集、大纲共创、分段起草与读者视角校验。推荐理由：写技术规范、方案书或决策文档（RFC）时条理清晰。",
+    "category": "Prompt",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "文档协作",
+      "RFC",
+      "写作"
+    ]
+  },
+  {
+    "id": "202612230030",
+    "name": "docx",
+    "description": "Word（.docx）文档读写与编辑。",
+    "full_description": "支持创建、解析、修改 Word 文档排版、表格和样式。推荐理由：处理合同、报告等传统办公文档时必备工具。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "Word",
+      "docx",
+      "办公文档"
+    ]
+  },
+  {
+    "id": "202612230031",
+    "name": "ego-browser",
+    "description": "默认浏览器操作与网页自动化技能。",
+    "full_description": "支持打开操作网站、点击填表、截图、提取数据和登录态交互。推荐理由：本机保留技能，网页巡检和自动化操作非常方便。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 86,
+    "tags": [
+      "浏览器操作",
+      "自动化",
+      "截图"
+    ]
+  },
+  {
+    "id": "202612230032",
+    "name": "email-sequence",
+    "description": "自动化邮件序列与生命周期触达。",
+    "full_description": "设计欢迎系列、培育邮件、召回邮件和触发式自动化邮件流。推荐理由：搭建用户生命周期自动化触达体系的实用蓝图。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "邮件营销",
+      "自动化",
+      "生命周期"
+    ]
+  },
+  {
+    "id": "202612230033",
+    "name": "financial-analysis",
+    "description": "财务建模、估值与 ROI 分析。",
+    "full_description": "覆盖 DCF、P&L、盈亏平衡、敏感性分析、NPV/IRR 和商业论证。推荐理由：做项目投资回报测算或商业案例分析时可直接套用。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "财务分析",
+      "估值",
+      "ROI"
+    ]
+  },
+  {
+    "id": "202612230034",
+    "name": "form-cro",
+    "description": "表单转化率优化指南。",
+    "full_description": "优化联系表单、演示预约、问卷和结账表单的字段设计与交互摩擦。推荐理由：提升留资率立竿见影，前端做表单体验优化也可参考。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "表单优化",
+      "CRO",
+      "转化率"
+    ]
+  },
+  {
+    "id": "202612230035",
+    "name": "free-tool-strategy",
+    "description": "营销型免费小工具引流策略。",
+    "full_description": "规划和评估用于获客、SEO 和品牌传播的免费在线工具。推荐理由：开发者最擅长的工程化获客方式，用小工具带自然流量。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "免费工具",
+      "获客",
+      "增长"
+    ]
+  },
+  {
+    "id": "202612230036",
+    "name": "frontend-design",
+    "description": "高审美生产级前端界面设计指南。",
+    "full_description": "强调独特视觉风格、排版层次与细节质感，避免千篇一律的 AI 审美。推荐理由：做独立产品官网或特色 UI 时非常出彩。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 86,
+    "tags": [
+      "前端设计",
+      "UI",
+      "审美"
+    ]
+  },
+  {
+    "id": "202612230037",
+    "name": "hono",
+    "description": "Hono 轻量 Web 框架开发与 CLI 指南。",
+    "full_description": "支持文档查询、API 检索、请求测试和打包体积优化。推荐理由：本机保留技能，边缘函数和轻量 API 服务首选。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 83,
+    "tags": [
+      "Hono",
+      "API",
+      "边缘计算"
+    ]
+  },
+  {
+    "id": "202612230038",
+    "name": "humanizer-zh",
+    "description": "去除中文文本中的 AI 生成痕迹。",
+    "full_description": "识别并改写夸大修辞、模板化连接词、三段式排比等典型 AI 味表达。推荐理由：中文长文、文档、博客发布前润色，让语气更自然像真人。",
+    "category": "Prompt",
+    "github_url": "https://github.com/op7418/Humanizer-zh",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 81,
+    "tags": [
+      "去AI味",
+      "中文写作",
+      "润色"
+    ]
+  },
+  {
+    "id": "202612230039",
+    "name": "impeccable",
+    "description": "全链路前端 UI 审查与打磨工具。",
+    "full_description": "覆盖设计、重构、审查、精简、动效、文案、响应式及 Design Token 沉淀。推荐理由：适合给已有界面做全面体检和精致度提升。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 87,
+    "tags": [
+      "UI打磨",
+      "设计审查",
+      "设计系统"
+    ]
+  },
+  {
+    "id": "202612230040",
+    "name": "innovation-strategy",
+    "description": "企业创新管理与 Stage-Gate 流程。",
+    "full_description": "涵盖创新组合管理、设计思维、企业创投与颠覆式创新应对。推荐理由：偏组织级创新管理与战略研讨。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 75,
+    "tags": [
+      "创新战略",
+      "管理",
+      "设计思维"
+    ]
+  },
+  {
+    "id": "202612230041",
+    "name": "internal-comms",
+    "description": "企业内部沟通与汇报写作模板。",
+    "full_description": "覆盖状态周报、管理层更新、3P 总结、FAQ 和故障通告。推荐理由：需要快速产出结构清晰的内部同步稿时好用。",
+    "category": "Prompt",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 76,
+    "tags": [
+      "内部沟通",
+      "周报",
+      "汇报"
+    ]
+  },
+  {
+    "id": "202612230042",
+    "name": "kaizen",
+    "description": "避免过度工程的持续改进编码原则。",
+    "full_description": "提供重构、错误处理、校验和系统演进的务实方法。推荐理由：本机保留技能，写代码更克制实用。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 83,
+    "tags": [
+      "重构",
+      "工程规范",
+      "Kaizen"
+    ]
+  },
+  {
+    "id": "202612230043",
+    "name": "launch-strategy",
+    "description": "产品发布与 GTM 上线策略。",
+    "full_description": "覆盖 Product Hunt 发布、内测等待列表、功能公告和发布检查清单。推荐理由：独立产品上线前对照检查，避免遗漏宣发关键环节。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "产品发布",
+      "GTM",
+      "上线清单"
+    ]
+  },
+  {
+    "id": "202612230044",
+    "name": "lead-magnets",
+    "description": "线索诱饵与获客资料设计。",
+    "full_description": "设计用于留资获取邮箱的高价值清单、模板、报告等资料。推荐理由：搭配落地页和邮件序列使用，提高访客转线索效率。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "线索获取",
+      "增长",
+      "营销"
+    ]
+  },
+  {
+    "id": "202612230045",
+    "name": "m-and-a-strategy",
+    "description": "并购（M&A）战略与投后整合。",
+    "full_description": "涵盖标的筛选、协同效应建模、Day 1 准备和百日整合计划。推荐理由：高度垂直的资本运作与并购咨询场景。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 74,
+    "tags": [
+      "并购",
+      "战略",
+      "咨询"
+    ]
+  },
+  {
+    "id": "202612230046",
+    "name": "market-research",
+    "description": "市场调研与行业全景分析。",
+    "full_description": "提供行业结构、趋势扫描、市场规模与竞争格局的系统调研模板。推荐理由：切入新领域前快速建立行业认知。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "市场调研",
+      "行业分析",
+      "咨询"
+    ]
+  },
+  {
+    "id": "202612230047",
+    "name": "market-sizing-analysis",
+    "description": "TAM/SAM/SOM 市场规模测算。",
+    "full_description": "结合自上而下、自下而上和价值理论方法测算可触达市场空间。推荐理由：准备融资 BP 或评估项目天花板时很实用。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "市场规模",
+      "TAM",
+      "BP"
+    ]
+  },
+  {
+    "id": "202612230048",
+    "name": "marketing-ideas",
+    "description": "SaaS 与软件产品营销创意库。",
+    "full_description": "提供多渠道、低成本的软件推广思路与增长战术灵感。推荐理由：产品做完不知道怎么推广时翻看，能快速打开思路。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "营销创意",
+      "SaaS",
+      "推广"
+    ]
+  },
+  {
+    "id": "202612230049",
+    "name": "marketing-psychology",
+    "description": "营销心理学与行为科学应用。",
+    "full_description": "将锚定效应、社会认同、稀缺性、损失厌恶等心智模型融入产品与营销。推荐理由：优化定价展示、文案和引导设计时非常启发思路。",
+    "category": "Prompt",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "营销心理学",
+      "行为科学",
+      "转化"
+    ]
+  },
+  {
+    "id": "202612230050",
+    "name": "mcp-builder",
+    "description": "构建高质量 MCP Server 的完整指南。",
+    "full_description": "覆盖 Python FastMCP 与 Node/TS MCP SDK 的工具设计、Schema 与错误处理。推荐理由：本机保留技能，自建外部工具集成必备。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "MCP",
+      "FastMCP",
+      "AI开发"
+    ]
+  },
+  {
+    "id": "202612230051",
+    "name": "motion",
+    "description": "Motion Vue（motion-v）动效开发指南。",
+    "full_description": "覆盖手势动画、滚动联动、布局过渡和 Vue/Nuxt 动效组合函数。推荐理由：本机保留技能，给 Vue 页面加丝滑交互动效很方便。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "Motion",
+      "动效",
+      "Vue"
+    ]
+  },
+  {
+    "id": "202612230052",
+    "name": "multi-agent-patterns",
+    "description": "复杂任务多智能体架构设计模式。",
+    "full_description": "涵盖任务拆分、角色专精、协作通信和上下文隔离实践。推荐理由：设计多 Agent 系统避免踩坑的实用参考。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "多智能体",
+      "架构",
+      "Agent"
+    ]
+  },
+  {
+    "id": "202612230053",
+    "name": "node-patterns",
+    "description": "Node.js 后端开发常用架构与异步模式。",
+    "full_description": "覆盖 Express/Fastify、异步错误处理、流（Streams）和并发控制。推荐理由：本机保留技能，写稳健 Node 服务参考。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "Node.js",
+      "后端",
+      "异步"
+    ]
+  },
+  {
+    "id": "202612230054",
+    "name": "notes",
+    "description": "使用 git notes 给提交附加元数据。",
+    "full_description": "在不改动 commit 历史的前提下记录审查状态、测试结果和质量注解。推荐理由：本机保留技能，Git 进阶协作技巧。",
+    "category": "CLI",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "Git",
+      "notes",
+      "CLI"
+    ]
+  },
+  {
+    "id": "202612230055",
+    "name": "nothing-design",
+    "description": "Nothing 极简工业风设计系统。",
+    "full_description": "仅在明确要求 Nothing 风格时触发的专属设计规范。推荐理由：风格鲜明独特，适合极客工具或概念页面。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "Nothing风格",
+      "设计系统",
+      "UI"
+    ]
+  },
+  {
+    "id": "202612230056",
+    "name": "nuxt",
+    "description": "Nuxt 全栈 Vue 框架开发规范。",
+    "full_description": "覆盖 SSR、自动导入、文件路由、server routes、useFetch 和中间件。推荐理由：本机保留技能，Nuxt 全栈开发主力参考。",
+    "category": "Script",
+    "github_url": "https://github.com/nuxt/nuxt",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 86,
+    "tags": [
+      "Nuxt",
+      "SSR",
+      "全栈"
+    ]
+  },
+  {
+    "id": "202612230057",
+    "name": "nuxt-better-auth",
+    "description": "Nuxt 集成 @onmax/nuxt-better-auth 鉴权。",
+    "full_description": "覆盖 useUserSession、服务端鉴权助手、路由保护和 Better Auth 插件。推荐理由：本机保留技能，Nuxt 项目快速落地登录认证。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "Nuxt",
+      "Better Auth",
+      "鉴权"
+    ]
+  },
+  {
+    "id": "202612230058",
+    "name": "nuxt-content",
+    "description": "Nuxt Content v3 内容集合与 MDC 指南。",
+    "full_description": "涵盖 collections、queryCollection API、MDC 渲染、i18n 和 LLMs 集成。推荐理由：本机保留技能，做博客和文档站非常顺手。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "Nuxt Content",
+      "Markdown",
+      "文档站"
+    ]
+  },
+  {
+    "id": "202612230059",
+    "name": "nuxt-modules",
+    "description": "Nuxt 模块开发与发布全流程指南。",
+    "full_description": "覆盖 defineNuxtModule、Kit 工具、Hooks、E2E 测试与 npm 发布。推荐理由：本机保留技能，封装内部或开源 Nuxt 模块时必备。",
+    "category": "Script",
+    "github_url": "https://github.com/nuxt/starter",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 81,
+    "tags": [
+      "Nuxt模块",
+      "Kit",
+      "开源"
+    ]
+  },
+  {
+    "id": "202612230060",
+    "name": "nuxt-ui",
+    "description": "@nuxt/ui v4 组件与 Tailwind Variants 指南。",
+    "full_description": "涵盖 Button/Modal/Form/Table 等常用组件及主题定制模式。推荐理由：本机保留技能，Nuxt 生态快速构建美观后台。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "Nuxt UI",
+      "Tailwind",
+      "组件库"
+    ]
+  },
+  {
+    "id": "202612230061",
+    "name": "nuxthub",
+    "description": "NuxtHub v0.10.4 数据库与边缘存储指南。",
+    "full_description": "覆盖 hub:db（Drizzle ORM）、hub:kv、hub:blob 和多云部署配置。推荐理由：本机保留技能，Cloudflare/Vercel 全栈部署很省心。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "NuxtHub",
+      "Drizzle",
+      "边缘计算"
+    ]
+  },
+  {
+    "id": "202612230062",
+    "name": "onboarding-cro",
+    "description": "新用户注册后引导与激活优化。",
+    "full_description": "优化首次使用体验（FTUE）、引导步骤和激活漏斗。推荐理由：提升新用户留存和首日激活率的实用方法论。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "用户引导",
+      "CRO",
+      "激活"
+    ]
+  },
+  {
+    "id": "202612230063",
+    "name": "operations-analysis",
+    "description": "业务与供应链运营效率分析。",
+    "full_description": "覆盖精益/六西格玛、瓶颈识别、价值流图、SOP 和 KPI 看板（注：非 IT 运维）。推荐理由：梳理业务流程和降本增效时有成熟工具。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 76,
+    "tags": [
+      "运营分析",
+      "流程优化",
+      "SOP"
+    ]
+  },
+  {
+    "id": "202612230064",
+    "name": "page-cro",
+    "description": "落地页与营销页转化率优化。",
+    "full_description": "从首屏价值主张、信任背书、CTA 到页面结构的系统优化清单。推荐理由：上线前自查官网落地页转化瓶颈的首选技能。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "落地页",
+      "CRO",
+      "转化率"
+    ]
+  },
+  {
+    "id": "202612230065",
+    "name": "paid-ads",
+    "description": "付费广告投放与策略优化。",
+    "full_description": "覆盖 Google Ads、Meta、LinkedIn 等平台的受众定向、出价和 ROAS 优化。推荐理由：需要投放买量时用于制定测试和复盘框架。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "付费广告",
+      "ROAS",
+      "买量"
+    ]
+  },
+  {
+    "id": "202612230066",
+    "name": "paywall-upgrade-cro",
+    "description": "应用内付费墙与升级弹窗优化。",
+    "full_description": "优化免费转付费提示、套餐升级页和增购弹窗的展示时机与文案。推荐理由：做订阅制工具或 App 变现时可直接参考。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "付费墙",
+      "变现",
+      "CRO"
+    ]
+  },
+  {
+    "id": "202612230067",
+    "name": "pdf",
+    "description": "PDF 文档解析、合并、拆分与 OCR。",
+    "full_description": "支持提取文字/表格、合并拆分、加水印、表单填充与扫描件 OCR。推荐理由：几乎所有办公和资料处理场景都会用到的通用利器。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 83,
+    "tags": [
+      "PDF",
+      "OCR",
+      "文档处理"
+    ]
+  },
+  {
+    "id": "202612230068",
+    "name": "performance-audit",
+    "description": "Web 应用全面性能审计流程。",
+    "full_description": "覆盖加载性能、运行时瓶颈、资源体积和 Core Web Vitals 排查。推荐理由：本机保留技能，上线前做性能体检。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "性能审计",
+      "CWV",
+      "Web"
+    ]
+  },
+  {
+    "id": "202612230069",
+    "name": "pinia",
+    "description": "Pinia 官方推荐 Vue 状态管理规范。",
+    "full_description": "涵盖 store 定义、state/getters/actions 组织及类型安全模式。推荐理由：本机保留技能，大型 Vue/Nuxt 状态管理必备。",
+    "category": "Script",
+    "github_url": "https://github.com/vuejs/pinia",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "Pinia",
+      "状态管理",
+      "Vue"
+    ]
+  },
+  {
+    "id": "202612230070",
+    "name": "pnpm",
+    "description": "pnpm 包管理与 Workspace 进阶用法。",
+    "full_description": "涵盖严格依赖隔离、catalogs、patches、overrides 和常用命令。推荐理由：本机保留技能，日常 JS/TS 项目包管理必备。",
+    "category": "CLI",
+    "github_url": "https://github.com/pnpm/pnpm",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 83,
+    "tags": [
+      "pnpm",
+      "Monorepo",
+      "包管理"
+    ]
+  },
+  {
+    "id": "202612230071",
+    "name": "pnpm-deps-upgrade",
+    "description": "pnpm 项目安全升级依赖标准流程。",
+    "full_description": "校验工作区同步、ncu 升级、重建 lockfile、处理 allowBuilds 并跑检查提交。推荐理由：本机保留技能，升级依赖不容易翻车。",
+    "category": "CLI",
+    "github_url": "https://github.com/soybeanjs/skills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "pnpm",
+      "依赖升级",
+      "自动化"
+    ]
+  },
+  {
+    "id": "202612230072",
+    "name": "popup-cro",
+    "description": "弹窗与浮层转化优化。",
+    "full_description": "覆盖退出意图弹窗、滚动触发条、通知栏的体验与转化平衡。推荐理由：需要做轻度弹窗拉新或公告提示时可避免打扰用户。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "弹窗",
+      "CRO",
+      "交互"
+    ]
+  },
+  {
+    "id": "202612230073",
+    "name": "postgresql-code-review",
+    "description": "PostgreSQL 专项代码审查规范。",
+    "full_description": "重点检查 JSONB、数组、Schema 设计、函数性能及 RLS 行级安全策略。推荐理由：本机保留技能，审查数据库变更很靠谱。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "PostgreSQL",
+      "代码审查",
+      "RLS"
+    ]
+  },
+  {
+    "id": "202612230074",
+    "name": "postgresql-optimization",
+    "description": "PostgreSQL 高级特性与性能优化。",
+    "full_description": "覆盖 JSONB、范围类型、全文检索、窗口函数和扩展生态优化。推荐理由：本机保留技能，SQL 调优和数据建模利器。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "PostgreSQL",
+      "性能优化",
+      "SQL"
+    ]
+  },
+  {
+    "id": "202612230075",
+    "name": "pptx",
+    "description": "PowerPoint（.pptx）创建与编辑。",
+    "full_description": "支持生成、读取、修改演示文稿的版式、内容与图表。推荐理由：需要输出传统 PPT 文件交付时非常省力。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 81,
+    "tags": [
+      "PPT",
+      "pptx",
+      "演示文稿"
+    ]
+  },
+  {
+    "id": "202612230076",
+    "name": "pricing-strategy",
+    "description": "定价、套餐打包与变现策略。",
+    "full_description": "分析免费增值、按席位/用量计费、年付折扣和价格梯度设计。推荐理由：SaaS 或工具产品确定商业模式和定价方案时非常有用。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "定价策略",
+      "商业模式",
+      "SaaS"
+    ]
+  },
+  {
+    "id": "202612230077",
+    "name": "product-marketing-context",
+    "description": "产品营销上下文基础文档模板。",
+    "full_description": "沉淀目标用户（ICP）、产品定位、核心价值和竞品差异化文档。推荐理由：其他营销 skill 的共享上下文底座，做统一输出前建议先建好。",
+    "category": "Prompt",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "产品定位",
+      "ICP",
+      "上下文"
+    ]
+  },
+  {
+    "id": "202612230078",
+    "name": "programmatic-seo",
+    "description": "程序化 SEO 批量页面策略。",
+    "full_description": "指导用模板与结构化数据批量构建长尾关键词页面（目录页/城市页/对比页）。推荐理由：适合数据驱动的内容站和工具站规模化获取搜索流量。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "程序化SEO",
+      "长尾词",
+      "流量"
+    ]
+  },
+  {
+    "id": "202612230079",
+    "name": "prompt-engineering",
+    "description": "生产级提示词工程与优化指南。",
+    "full_description": "覆盖系统提示词、子代理提示词、模板设计和输出稳定性调优。推荐理由：写 Agent 指令和 LLM 应用必备基础功。",
+    "category": "Prompt",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "提示词工程",
+      "LLM",
+      "模板"
+    ]
+  },
+  {
+    "id": "202612230080",
+    "name": "referral-program",
+    "description": "推荐裂变与联盟分销计划设计。",
+    "full_description": "设计老带新激励、病毒循环和 Affiliate 分销机制。推荐理由：降低获客成本、激活存量用户口碑传播的实战框架。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "裂变",
+      "推荐计划",
+      "增长"
+    ]
+  },
+  {
+    "id": "202612230081",
+    "name": "reka-ui",
+    "description": "Reka UI 无头 Vue 组件开发指南。",
+    "full_description": "提供无障碍原语 API、asChild 组合、受控/非受控状态和样式集成模式。推荐理由：本机保留技能，定制无障碍组件库首选。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 83,
+    "tags": [
+      "Reka UI",
+      "无障碍",
+      "Vue"
+    ]
+  },
+  {
+    "id": "202612230082",
+    "name": "remotion-best-practices",
+    "description": "Remotion React 编程式视频制作规范。",
+    "full_description": "整理组件结构、时间轴动画、资源加载与渲染性能最佳实践。推荐理由：本机保留技能，用代码生成产品宣传视频很酷。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 83,
+    "tags": [
+      "Remotion",
+      "React",
+      "视频生成"
+    ]
+  },
+  {
+    "id": "202612230083",
+    "name": "reverse-engineer-anything",
+    "description": "二进制、JS、固件与 Web 逆向分析。",
+    "full_description": "使用 REA 对原生/托管/Electron/打包产物和 Web 应用进行分析并辅助重构或构建 Agent 环境。推荐理由：本机保留技能，排查闭源依赖或研究实现机制很强。",
+    "category": "CLI",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "逆向工程",
+      "Electron",
+      "安全分析"
+    ]
+  },
+  {
+    "id": "202612230084",
+    "name": "revops",
+    "description": "营收运营（RevOps）与线索流转。",
+    "full_description": "梳理市场到销售的线索生命周期、CRM 分层和转化漏斗协同。推荐理由：偏 B2B 团队运营参考，个人项目很少用到。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 76,
+    "tags": [
+      "RevOps",
+      "销售运营",
+      "B2B"
+    ]
+  },
+  {
+    "id": "202612230085",
+    "name": "risk-management",
+    "description": "企业风险管理与风险登记册。",
+    "full_description": "构建风险评估矩阵、量化风险并制定缓解与应急预案。推荐理由：大型项目立项或合规审查时可用于补齐风险章节。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 76,
+    "tags": [
+      "风险管理",
+      "合规",
+      "咨询"
+    ]
+  },
+  {
+    "id": "202612230086",
+    "name": "sales-enablement",
+    "description": "销售赋能资料与异议处理。",
+    "full_description": "生成面向销售团队的一页纸、Pitch Deck 和常见客户异议话术。推荐理由：准备 B2B 售前演示和客户答疑材料时可快速产出。",
+    "category": "Prompt",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 76,
+    "tags": [
+      "销售赋能",
+      "售前",
+      "话术"
+    ]
+  },
+  {
+    "id": "202612230087",
+    "name": "schema-markup",
+    "description": "SEO 结构化数据（JSON-LD）标记。",
+    "full_description": "为网站添加 FAQ、Product、Breadcrumb、Review 等 Schema.org 结构化数据。推荐理由：直接关系到搜索富摘要展示，前端/全栈开发做 SEO 很实用。",
+    "category": "Script",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "Schema",
+      "JSON-LD",
+      "SEO"
+    ]
+  },
+  {
+    "id": "202612230088",
+    "name": "security-review",
+    "description": "代码安全全面审查清单。",
+    "full_description": "排查注入、鉴权越权、敏感信息泄露和常见 Web 漏洞。推荐理由：本机保留技能，涉及用户数据和支付接口必跑。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 86,
+    "tags": [
+      "安全审查",
+      "漏洞",
+      "代码质量"
+    ]
+  },
+  {
+    "id": "202612230089",
+    "name": "seo-audit",
+    "description": "网站 SEO 全面审查与诊断。",
+    "full_description": "排查技术 SEO、抓取索引、Meta 标签、内容结构和性能问题。推荐理由：网站上线前或流量下滑时用于系统化体检。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 81,
+    "tags": [
+      "SEO审查",
+      "技术SEO",
+      "诊断"
+    ]
+  },
+  {
+    "id": "202612230090",
+    "name": "seven-dimension-feasibility-analysis",
+    "description": "七维度项目可行性分析报告。",
+    "full_description": "严格从投资必要性、技术、财务、组织、经济、社会、风险控制七个维度展开详实分析。推荐理由：中文项目立项、申报书和方案评审的高频模板。",
+    "category": "Prompt",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "可行性分析",
+      "立项",
+      "报告"
+    ]
+  },
+  {
+    "id": "202612230091",
+    "name": "site-architecture",
+    "description": "网站信息架构与页面层级规划。",
+    "full_description": "规划导航结构、URL 层级、内链策略和栏目分布。推荐理由：新建多页面官网或文档站时有助于梳理清晰的浏览路径。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "信息架构",
+      "导航",
+      "SEO"
+    ]
+  },
+  {
+    "id": "202612230092",
+    "name": "skill-creator",
+    "description": "创建、迭代与评测 Agent Skill。",
+    "full_description": "支持从零构建 skill、优化触发描述、跑 evals 基准测试与版本对比。推荐理由：本机保留技能，后续自己维护或定制 skill 全靠它。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 88,
+    "tags": [
+      "Skill开发",
+      "评测",
+      "Agent"
+    ]
+  },
+  {
+    "id": "202612230093",
+    "name": "slack-gif-creator",
+    "description": "Slack 优化的动态 GIF 制作工具。",
+    "full_description": "提供适用于聊天场景的动图尺寸约束、动画思路与校验方法。推荐理由：做趣味表情或轻量功能演示动图时可以用。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 74,
+    "tags": [
+      "GIF",
+      "动效",
+      "Slack"
+    ]
+  },
+  {
+    "id": "202612230094",
+    "name": "slidev",
+    "description": "基于 Markdown + Vue 的开发者幻灯片。",
+    "full_description": "支持代码高亮、Vue 组件、动画和交互式技术演示。推荐理由：本机保留技能，技术分享和课程 PPT 首选。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "Slidev",
+      "Vue",
+      "技术演示"
+    ]
+  },
+  {
+    "id": "202612230095",
+    "name": "software-architecture",
+    "description": "高质量软件架构设计指南。",
+    "full_description": "帮助权衡模块边界、分层耦合、扩展性和长期维护成本。推荐理由：本机保留技能，新建项目或重构前理清架构。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "软件架构",
+      "设计原则",
+      "工程"
+    ]
+  },
+  {
+    "id": "202612230096",
+    "name": "soybean-design",
+    "description": "SoybeanAdmin 清新克制卡片化设计语言。",
+    "full_description": "适用于 Web/小程序/App 后台列表、表单、详情和 Dashboard 页面。推荐理由：中后台业务页面设计规范清晰，接地气。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "Soybean",
+      "中后台",
+      "UI规范"
+    ]
+  },
+  {
+    "id": "202612230097",
+    "name": "soybean-standard-projects",
+    "description": "迁移项目至 SoybeanJS 标准工程模板。",
+    "full_description": "用 vite-plus 替代分散的 vite/vitest/eslint/prettier 等工具配置。推荐理由：需要将旧 pnpm monorepo 统一到 Soybean 规范时可找回。",
+    "category": "Script",
+    "github_url": "https://github.com/soybeanjs/skills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "Soybean",
+      "vite-plus",
+      "工程化"
+    ]
+  },
+  {
+    "id": "202612230098",
+    "name": "startup-financial-modeling",
+    "description": "初创公司 3–5 年财务预测模型。",
+    "full_description": "测算收入预测、成本结构、现金流、烧钱率与跑道（Runway）。推荐理由：早期项目算账或准备种子轮/A 轮材料时实用。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "财务模型",
+      "创业",
+      "Runway"
+    ]
+  },
+  {
+    "id": "202612230099",
+    "name": "strategy-frameworks",
+    "description": "经典商业战略框架速查与应用。",
+    "full_description": "覆盖 SWOT、BCG、麦肯锡 7S、波特五力、商业模式画布和平衡计分卡。推荐理由：需要结构化拆解商业问题时可快速选型。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "战略框架",
+      "SWOT",
+      "商业画布"
+    ]
+  },
+  {
+    "id": "202612230100",
+    "name": "subagent-driven-development",
+    "description": "子代理驱动的并行任务开发流程。",
+    "full_description": "适合将独立任务拆分派发给多个子代理并在任务间执行代码审查。推荐理由：本机保留技能，提升复杂需求迭代效率。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "子代理",
+      "并行开发",
+      "Agent"
+    ]
+  },
+  {
+    "id": "202612230101",
+    "name": "supabase",
+    "description": "Supabase Postgres 性能与最佳实践。",
+    "full_description": "聚焦查询优化、索引策略、连接池与 RLS 安全规范。推荐理由：本机保留技能，与现有 supabase-postgres-best-practices 互补。",
+    "category": "Script",
+    "github_url": "https://github.com/supabase/agent-skills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 86,
+    "tags": [
+      "Supabase",
+      "PostgreSQL",
+      "优化"
+    ]
+  },
+  {
+    "id": "202612230102",
+    "name": "talent-strategy",
+    "description": "人力资源与人才发展战略。",
+    "full_description": "涵盖编制规划、能力盘点、薪酬对标、继任计划和留才策略。推荐理由：偏 HR 与团队管理场景，日常开发很少用到。",
+    "category": "Agent",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 74,
+    "tags": [
+      "人才战略",
+      "HR",
+      "管理"
+    ]
+  },
+  {
+    "id": "202612230103",
+    "name": "test-driven-development",
+    "description": "TDD 测试驱动开发标准流程。",
+    "full_description": "先写失败测试，再实现最小可用代码使其通过，确保测试真实有效。推荐理由：本机保留技能，修 Bug 和核心逻辑开发很可靠。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "TDD",
+      "单元测试",
+      "质量"
+    ]
+  },
+  {
+    "id": "202612230104",
+    "name": "testing-business-ideas",
+    "description": "商业想法低成本验证方法论。",
+    "full_description": "基于《Testing Business Ideas》方法拆解假设并设计最小验证实验。推荐理由：投入大量开发时间前先低成本验证需求真伪，减少做无用功。",
+    "category": "Agent",
+    "github_url": "https://github.com/coreyhaines31/marketingskills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 78,
+    "tags": [
+      "商业验证",
+      "MVP",
+      "创业"
+    ]
+  },
+  {
+    "id": "202612230105",
+    "name": "theme-factory",
+    "description": "预设与自定义文档/页面主题美化。",
+    "full_description": "内置 10 套主题配色与字体方案，可一键应用到幻灯片、报告或 HTML。推荐理由：快速告别默认丑样式，适合演示与汇报材料。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "主题",
+      "配色",
+      "美化"
+    ]
+  },
+  {
+    "id": "202612230106",
+    "name": "thought-based-reasoning",
+    "description": "思维链与复杂推理提示词指南。",
+    "full_description": "系统整理 CoT、Self-Consistency、Tree of Thoughts、ReAct、Reflexion 等推理范式。推荐理由：调优复杂推理任务 Prompt 时的实用理论手册。",
+    "category": "Prompt",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 79,
+    "tags": [
+      "CoT",
+      "推理",
+      "提示词"
+    ]
+  },
+  {
+    "id": "202612230107",
+    "name": "threejs-skills",
+    "description": "Three.js 3D 场景与交互开发指南。",
+    "full_description": "收录常见 3D 建模、渲染与交互示例。推荐理由：本机保留技能，做网页 3D 可视化或创意展示备用。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/pinkforest/threejs-playground",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 80,
+    "tags": [
+      "Three.js",
+      "3D",
+      "WebGL"
+    ]
+  },
+  {
+    "id": "202612230108",
+    "name": "ts-library",
+    "description": "TypeScript 开源库开发全景指南。",
+    "full_description": "提炼自 20+ 高质量库的 exports 配置、类型推导、构建、测试与发布实践。推荐理由：本机保留技能，写专业 npm 包非常有参考价值。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "TS库",
+      "开源",
+      "工程化"
+    ]
+  },
+  {
+    "id": "202612230109",
+    "name": "tsdown",
+    "description": "tsdown 高速 TypeScript 库打包器。",
+    "full_description": "基于 Rolldown 与 Oxc，覆盖多入口、DTS 生成和库发布配置。推荐理由：本机保留技能，写 npm TS 包极快且简洁。",
+    "category": "Script",
+    "github_url": "https://github.com/rolldown/tsdown",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "tsdown",
+      "打包",
+      "TypeScript"
+    ]
+  },
+  {
+    "id": "202612230110",
+    "name": "turborepo",
+    "description": "Turborepo Monorepo 任务编排与缓存。",
+    "full_description": "覆盖 turbo.json、依赖流水线、affected 增量构建和边界管理。推荐理由：本机保留技能，多包仓库 CI 提速利器。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 83,
+    "tags": [
+      "Turborepo",
+      "Monorepo",
+      "CI"
+    ]
+  },
+  {
+    "id": "202612230111",
+    "name": "typescript-functional-style",
+    "description": "TypeScript 函数式编码风格规范。",
+    "full_description": "强调纯函数组合、不可变性、精确类型和声明式数据变换。推荐理由：本机保留技能，提升 TS 代码可读性与可测试性。",
+    "category": "Script",
+    "github_url": "https://github.com/soybeanjs/skills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "TypeScript",
+      "函数式",
+      "规范"
+    ]
+  },
+  {
+    "id": "202612230112",
+    "name": "typescript-strict",
+    "description": "TypeScript 严格模式与高级类型技巧。",
+    "full_description": "涵盖类型收窄、泛型约束、辨识联合类型和严格空值处理。推荐理由：本机保留技能，减少 any 提升类型安全。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "TypeScript",
+      "类型安全",
+      "进阶"
+    ]
+  },
+  {
+    "id": "202612230113",
+    "name": "ui-ux-pro-max",
+    "description": "内置可检索设计数据库的 UI/UX 技能。",
+    "full_description": "提供配色、排版、布局、行业风格和交互模式的智能检索与建议。推荐理由：本机保留的核心设计参考库，做新页面起稿效率极高。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 88,
+    "tags": [
+      "UI-UX",
+      "设计数据库",
+      "前端设计"
+    ]
+  },
+  {
+    "id": "202612230114",
+    "name": "unocss",
+    "description": "UnoCSS 原子化 CSS 配置与规则指南。",
+    "full_description": "覆盖预设选型、自定义规则、shortcuts 和图标/属性化模式。推荐理由：本机保留技能，Vue/Vite 项目极速写样式。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/unocss/unocss",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "UnoCSS",
+      "CSS",
+      "原子化"
+    ]
+  },
+  {
+    "id": "202612230115",
+    "name": "vean-aria",
+    "description": "@vean/aria 无头 Vue 组件使用指南。",
+    "full_description": "区分基础原语与 Compact 聚合组件，说明子路径导出和本地化配置。推荐理由：项目使用 Vean UI 体系时可找回使用。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/soybeanjs/vean-ui",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "Vean UI",
+      "Vue",
+      "无障碍"
+    ]
+  },
+  {
+    "id": "202612230116",
+    "name": "vean-ui",
+    "description": "Vean UI 组件库与 ConfigProvider 指南。",
+    "full_description": "帮助选择 styled 或 aria 包、配置主题与查阅组件 API 摘要。推荐理由：使用 @vean/ui 构建 Vue/Nuxt 应用时可找回参考。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/soybeanjs/vean-ui",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 77,
+    "tags": [
+      "Vean UI",
+      "组件库",
+      "Vue"
+    ]
+  },
+  {
+    "id": "202612230117",
+    "name": "vean-ui-develop",
+    "description": "Vean UI 组件库内部开发与审计规范。",
+    "full_description": "定义 aria/UI 分层、交付阶段和文档/测试生成工作流。推荐理由：仅在参与 soybeanjs/vean-ui 贡献时有用。",
+    "category": "Script",
+    "github_url": "https://github.com/soybeanjs/vean-ui",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 76,
+    "tags": [
+      "Vean UI",
+      "组件开发",
+      "Soybean"
+    ]
+  },
+  {
+    "id": "202612230118",
+    "name": "vercel-react-best-practices",
+    "description": "Vercel React/Next.js 性能优化规范。",
+    "full_description": "覆盖服务端渲染、请求瀑布消除、包体积控制和客户端渲染优化。推荐理由：写 React/Next.js 项目做性能优化时强烈推荐找回。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "React",
+      "Next.js",
+      "性能优化"
+    ]
+  },
+  {
+    "id": "202612230119",
+    "name": "vite",
+    "description": "Vite 构建配置与 HMR 性能调优。",
+    "full_description": "涵盖环境变量、别名、插件开发、分包和生产构建优化。推荐理由：本机保留技能，现代前端工程化基石。",
+    "category": "Script",
+    "github_url": "https://github.com/vitejs/vite",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "Vite",
+      "构建工具",
+      "前端"
+    ]
+  },
+  {
+    "id": "202612230120",
+    "name": "vitepress",
+    "description": "VitePress 静态文档站开发指南。",
+    "full_description": "结合 Markdown 与 Vue 组件构建高性能技术文档与主题定制。推荐理由：本机保留技能，写开源项目文档站首选。",
+    "category": "Script",
+    "github_url": "https://github.com/vuejs/vitepress",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "VitePress",
+      "文档站",
+      "Vue"
+    ]
+  },
+  {
+    "id": "202612230121",
+    "name": "vitest",
+    "description": "Vitest 单元测试与 Mock 最佳实践。",
+    "full_description": "覆盖测试编写、异步 Mock、覆盖率配置和测试过滤工作流。推荐理由：本机保留技能，Vite/TS 项目单元测试标配。",
+    "category": "Script",
+    "github_url": "https://github.com/vitest-dev/vitest",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "Vitest",
+      "单元测试",
+      "测试"
+    ]
+  },
+  {
+    "id": "202612230122",
+    "name": "vue",
+    "description": "Vue 3 核心开发规范与最佳实践。",
+    "full_description": "收录于 antfu/skills 的 Vue 框架知识与常见开发约定。推荐理由：本机保留技能，写 Vue 3 项目时减少 AI 生成过时语法。",
+    "category": "Script",
+    "github_url": "https://github.com/antfu/skills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 86,
+    "tags": [
+      "Vue",
+      "前端框架",
+      "规范"
+    ]
+  },
+  {
+    "id": "202612230123",
+    "name": "vue-best-practices",
+    "description": "Vue 3 进阶最佳实践合集。",
+    "full_description": "收录于 antfu/skills 的组件设计、响应式和性能建议。推荐理由：本机保留技能，保障 Vue 项目代码质量与可维护性。",
+    "category": "Script",
+    "github_url": "https://github.com/antfu/skills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 86,
+    "tags": [
+      "Vue",
+      "最佳实践",
+      "前端"
+    ]
+  },
+  {
+    "id": "202612230124",
+    "name": "vue-sfc-structure",
+    "description": "Vue SFC script setup 结构与分层规范。",
+    "full_description": "约束定义顺序、shallowRef 选择、template 绑定和 attrs 继承等细节。推荐理由：本机保留技能，让团队 Vue 单文件组件风格高度统一。",
+    "category": "Script",
+    "github_url": "https://github.com/soybeanjs/skills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "Vue SFC",
+      "编码规范",
+      "Soybean"
+    ]
+  },
+  {
+    "id": "202612230125",
+    "name": "vueuse-functions",
+    "description": "VueUse 常用组合式函数速查与指南。",
+    "full_description": "收录于 antfu/skills，帮助优先复用成熟的 VueUse 工具函数而非重复造轮子。推荐理由：本机保留技能，显著提升 Vue 开发效率。",
+    "category": "Script",
+    "github_url": "https://github.com/antfu/skills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "VueUse",
+      "Composables",
+      "Vue"
+    ]
+  },
+  {
+    "id": "202612230126",
+    "name": "web-artifacts-builder",
+    "description": "构建复杂多组件 HTML/React 交互 Artifact。",
+    "full_description": "适合用 React + Tailwind + shadcn/ui 打造带状态与路由的交互演示。推荐理由：本机保留技能，快速做高完成度原型非常方便。",
+    "category": "UI-UX",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 81,
+    "tags": [
+      "React",
+      "shadcn/ui",
+      "原型"
+    ]
+  },
+  {
+    "id": "202612230127",
+    "name": "web-design-guidelines",
+    "description": "Web 设计与界面体验审查规范。",
+    "full_description": "来自 antfu/skills 合集的网页设计与可用性检查规则。推荐理由：快速排查页面布局、交互和视觉细节问题。",
+    "category": "UI-UX",
+    "github_url": "https://github.com/antfu/skills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 82,
+    "tags": [
+      "Web设计",
+      "UI审查",
+      "规范"
+    ]
+  },
+  {
+    "id": "202612230128",
+    "name": "webapp-testing",
+    "description": "基于 Playwright 的本地 Web 应用测试。",
+    "full_description": "支持端到端功能验证、UI 调试、截图对比和控制台日志检查。推荐理由：本机保留技能，前端自动化回归利器。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "Playwright",
+      "E2E",
+      "测试"
+    ]
+  },
+  {
+    "id": "202612230129",
+    "name": "wechat-skyline",
+    "description": "微信小程序 Skyline 渲染引擎避坑指南。",
+    "full_description": "覆盖预设路由、open-container、share-element、嵌套滚动、Worklet 与降级兼容。推荐理由：本机保留技能，做高质量小程序转场与体验优化必备。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "微信小程序",
+      "Skyline",
+      "uni-app"
+    ]
+  },
+  {
+    "id": "202612230130",
+    "name": "wechatide-skill",
+    "description": "微信开发者工具（wechatide）自动化工作流。",
+    "full_description": "支持小程序/小游戏创建导入、编译预览上传、页面自动化、调试和云开发。推荐理由：本机保留技能，小程序联调与发版提效利器。",
+    "category": "CLI",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 84,
+    "tags": [
+      "微信开发者工具",
+      "小程序",
+      "自动化"
+    ]
+  },
+  {
+    "id": "202612230131",
+    "name": "wechatpay-payment-integration",
+    "description": "微信支付接入、示例代码与排障指南。",
+    "full_description": "覆盖 JSAPI、APP、H5、Native 支付选型、签名验签和接入质量评估。推荐理由：本机保留技能，接微信支付少踩坑。",
+    "category": "Script",
+    "github_url": "https://github.com/wechatpay-apiv3/wechatpay-skills",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 86,
+    "tags": [
+      "微信支付",
+      "支付接入",
+      "后端"
+    ]
+  },
+  {
+    "id": "202612230132",
+    "name": "worktrees",
+    "description": "使用 git worktree 并行管理多分支。",
+    "full_description": "无需 stash 即可同时开发多个分支、隔离测试和审查 PR。推荐理由：本机保留技能，多任务切换非常丝滑。",
+    "category": "CLI",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 83,
+    "tags": [
+      "Git",
+      "worktree",
+      "并行开发"
+    ]
+  },
+  {
+    "id": "202612230133",
+    "name": "xlsx",
+    "description": "Excel（.xlsx）表格处理与公式建模。",
+    "full_description": "支持读写编辑表格、公式计算、格式整理与数据清洗。推荐理由：处理业务数据表和财务报表时的高频刚需技能。",
+    "category": "Script",
+    "github_url": "",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 83,
+    "tags": [
+      "Excel",
+      "xlsx",
+      "表格"
+    ]
+  },
+  {
+    "id": "202612230134",
+    "name": "软著",
+    "description": "软件著作权申请材料自动生成。",
+    "full_description": "分析真实项目源码并引导生成申请表信息、代码材料与操作手册（DOCX/TXT）。推荐理由：国内项目申报软著极其省时，实测高频保留。",
+    "category": "Script",
+    "github_url": "https://github.com/Fokkyp/SoftwareCopyright-Skill",
+    "version": null,
+    "stars": null,
+    "updated_at": null,
+    "recommendation_score": 85,
+    "tags": [
+      "软著",
+      "知识产权",
+      "文档生成"
+    ]
   }
 ]
